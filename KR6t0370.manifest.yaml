@@ -1,0 +1,63 @@
+canonical_identifier: bkk:krp/KR6t0370/v1
+canonical_location: https://kanripo.org/bkk/KR6t0370/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0370_001.yaml, hash: 'sha256:8c9158304c4faae5177d61aab02025691893ff305f7a753c0142055279a9f843'}
+  - {seq: 2, filename: KR6t0370_002.yaml, hash: 'sha256:f2c0d7e6c00e199b1c3aba9306bfe3000ac0726c0fe4fa3a6a51c6f1771b7e7d'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0370_001.markers.yaml, hash: 'sha256:d14e945d9fa40a06f908ddcad5a0e08ad1b62a4d85f56aa3356384d24be82c30'}
+  - {seq: 2, role: markers, filename: assets/KR6t0370_002.markers.yaml, hash: 'sha256:d4e5c505a0a1de21658a2eab02f24f44be4aa34667916f8137582d190e1e25d9'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2228
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 1279
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6t0370_T_002-0716b24.h.2
+    span:
+    - body
+    - 0
+    - 1279
+  label: 末燈鈔末
+  type: section
+  level: 2
+metadata:
+  title: 末燈鈔
+  identifiers:
+    krp: KR6t0370
+    canon: T
+    vol: '83'
+    'no': '2659'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0370.xml
+  edition:
+    short: bkk
+hash: sha256:c01868f483c7c0e6fac4b25e4163aef954a1cf54c9dd540e1fb36795c0e58c58
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
+editions:
+- short: T
